@@ -12,6 +12,7 @@
 #include <copendaq/functionblock/function_block_type.h>
 
 #include <opendaq/opendaq.h>
+#include <opendaq/function_block_type.h>
 
 #include <copendaq_private.h>
 
@@ -27,7 +28,7 @@ daqErrCode daqFunctionBlockType_getInputPolicy(daqFunctionBlockType* self, daqFu
     return reinterpret_cast<daq::IFunctionBlockType*>(self)->getInputPolicy(reinterpret_cast<daq::FunctionBlockInputPolicy*>(policy));
 }
 
-daqErrCode daqFunctionBlockType_getSingleton(daqFunctionBlockType* self, daqBool* singleton)
+daqErrCode daqFunctionBlockType_getSingleton(daqFunctionBlockType* self, daqCBool* singleton)
 {
     return reinterpret_cast<daq::IFunctionBlockType*>(self)->getSingleton(singleton);
 }

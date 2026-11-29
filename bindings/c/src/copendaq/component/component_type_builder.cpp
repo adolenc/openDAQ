@@ -12,6 +12,7 @@
 #include <copendaq/component/component_type_builder.h>
 
 #include <opendaq/opendaq.h>
+#include <opendaq/component_type_builder.h>
 
 #include <copendaq_private.h>
 
@@ -107,12 +108,12 @@ daqErrCode daqComponentTypeBuilder_getInputPolicy(daqComponentTypeBuilder* self,
     return reinterpret_cast<daq::IComponentTypeBuilder*>(self)->getInputPolicy(reinterpret_cast<daq::FunctionBlockInputPolicy*>(policy));
 }
 
-daqErrCode daqComponentTypeBuilder_setSingleton(daqComponentTypeBuilder* self, daqBool singleton)
+daqErrCode daqComponentTypeBuilder_setSingleton(daqComponentTypeBuilder* self, daqCBool singleton)
 {
     return reinterpret_cast<daq::IComponentTypeBuilder*>(self)->setSingleton(singleton);
 }
 
-daqErrCode daqComponentTypeBuilder_getSingleton(daqComponentTypeBuilder* self, daqBool* singleton)
+daqErrCode daqComponentTypeBuilder_getSingleton(daqComponentTypeBuilder* self, daqCBool* singleton)
 {
     return reinterpret_cast<daq::IComponentTypeBuilder*>(self)->getSingleton(singleton);
 }
